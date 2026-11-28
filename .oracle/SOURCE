@@ -1,0 +1,4 @@
+upstream: https://github.com/gamemann/xdp-firewall
+commit: 4e578b0c38fca076bb59654c91631bc3fdda2a2f
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
